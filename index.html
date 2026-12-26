@@ -254,7 +254,7 @@ red=new vis.Network($('red'),{nodes:nodos,edges:lineas},{
 });
 red.on('click',e=>e.nodes.length?ver(e.nodes[0]):limpiar());
 pintar();
-const req=indexedDB.open('red_vinculos',1);
+const req=indexedDB.open('red_vinculos_publica_vacia',1);
 req.onupgradeneeded=()=>req.result.createObjectStore('d');
 req.onsuccess=()=>{
   db=req.result;
